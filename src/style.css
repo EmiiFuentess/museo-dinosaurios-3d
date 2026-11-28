@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0d0f14;
+}
+
+canvas {
+  display: block;
+}
+
+#blocker {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 12, 18, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  cursor: pointer;
+}
+
+#instructions {
+  text-align: center;
+  color: #f1f5f9;
+  padding: 2rem 3rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  background: rgba(20, 24, 34, 0.9);
+}
+
+#instructions h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.75rem;
+  color: #e2b05e;
+}
+
+#instructions p {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+#instructions span {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+#crosshair {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 5;
+}
