@@ -62,3 +62,73 @@ canvas {
   pointer-events: none;
   z-index: 5;
 }
+.hidden {
+  display: none !important;
+}
+
+#interact-prompt {
+  position: fixed;
+  bottom: 14%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(15, 18, 26, 0.88);
+  color: #f8fafc;
+  padding: 0.65rem 1.25rem;
+  border-radius: 8px;
+  border: 1px solid rgba(226, 176, 94, 0.6);
+  font-size: 0.95rem;
+  z-index: 6;
+  pointer-events: none;
+}
+
+#info-panel {
+  position: fixed;
+  right: 2.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 340px;
+  background: rgba(15, 18, 26, 0.92);
+  color: #f1f5f9;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(226, 176, 94, 0.5);
+  z-index: 8;
+  pointer-events: none;
+}
+
+#info-panel h2 {
+  color: #e2b05e;
+  font-style: italic;
+  font-size: 1.35rem;
+  margin-bottom: 0.85rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding-bottom: 0.5rem;
+}
+
+.info-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  margin-bottom: 0.9rem;
+}
+
+.info-meta em {
+  font-style: normal;
+  color: #ffffff;
+}
+
+#info-panel p {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #e2e8f0;
+  margin-bottom: 1rem;
+}
+
+#info-panel small {
+  display: block;
+  text-align: right;
+  color: #94a3b8;
+  font-size: 0.78rem;
+}

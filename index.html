@@ -10,10 +10,24 @@
       <div id="instructions">
         <h1>Museo de Paleontología 3D</h1>
         <p>Haz clic para iniciar el recorrido</p>
-        <span>Movimiento: W, A, S, D o Flechas | Mirar: Ratón | Pausa: ESC</span>
+        <span>Movimiento: W, A, S, D | Mirar: Ratón | Inspeccionar: E | Pausa: ESC</span>
       </div>
     </div>
+
     <div id="crosshair"></div>
+    <div id="interact-prompt" class="hidden"></div>
+
+    <div id="info-panel" class="hidden">
+      <h2 id="info-title"></h2>
+      <div class="info-meta">
+        <span><strong>Periodo:</strong> <em id="info-period"></em></span>
+        <span><strong>Dieta:</strong> <em id="info-diet"></em></span>
+        <span><strong>Dimensiones:</strong> <em id="info-dimensions"></em></span>
+      </div>
+      <p id="info-description"></p>
+      <small>Presiona [E] para cerrar la ficha</small>
+    </div>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
